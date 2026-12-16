@@ -1,0 +1,49 @@
+h1{
+    text-align: center;
+    color: white;
+}
+
+p{
+    text-align: center;
+    font-size: large;
+    color: white;
+}
+
+body{
+    background-color: black;
+}
+
+.Contact{
+    border: 5px solid #FF0000;
+    border-radius: 10px;
+}
+
+.NavBar li{
+    list-style: none;
+    display: inline-block;
+    padding: 0 20px;
+}
+
+.NavBar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 50px;
+    background-color: black;
+    border: 5px solid #FF0000;
+    border-radius: 10px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 10px 28px;
+    font-family: 'Courier New', Courier, monospace;
+    transition: all .5s ease-in-out; /* Creates a transition between the elements of the button when not hovering and hovering */
+    box-shadow: 0 0 0 0 #FF0000, 0 0 0 3px #FF0000;
+}
+
+button:hover{
+    box-shadow: 0 0 0 0 white, 0 0 0 6px white;
+    transform: scale(1.1); /* Transform increases the size of the button according to the scale you set it to*/
+}

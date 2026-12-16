@@ -1,0 +1,83 @@
+.NavBar li{
+    list-style: none;
+    display: inline-block;
+    padding: 0 20px;
+}
+
+.NavBar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: black;
+    border: 5px solid #FF0000;
+    border-radius: 10px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 10px 28px;
+    font-family: 'Courier New', Courier, monospace;
+    transition: all .5s ease-in-out; /* Creates a transition between the elements of the button when not hovering and hovering */
+    box-shadow: 0 0 0 0 #FF0000, 0 0 0 3px #FF0000;
+}
+
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+    border: 15px solid #FF0000;
+    border-radius: 10px;
+}
+
+
+.Choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.Choices li{
+    list-style: none;
+    display: inline-block;
+    padding: 0 20px;
+}
+
+.Story{
+    display: flex;
+    padding: 10px 40px;
+    background-color: black;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 5px solid #FF0000;
+    border-radius: 10px;
+    color: white;
+}
+
+
+body{
+    background-color: black;
+}
+
+button:hover{
+    box-shadow: 0 0 0 0 white, 0 0 0 6px white;
+    transform: scale(1.1); /* Transform increases the size of the button according to the scale you set it to*/
+}
+
+
+
+h1{
+    text-align: center;
+    padding: 10px 50px;
+    background-color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 5px solid #FF0000;
+    color: white;
+    }
+
+
+
+
